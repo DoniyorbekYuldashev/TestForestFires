@@ -4,7 +4,7 @@ import pickle
 # import numpy as np
 # from sklearn.preprocessing import StandardScaler
 
-#Import Ridge and Standard Sclaler models
+#Import Ridge and Standard Scaler models
 ridge_model=pickle.load(open('models/ridge.pkl','rb'))
 scaler_model=pickle.load(open('models/scaler.pkl', 'rb'))
 
